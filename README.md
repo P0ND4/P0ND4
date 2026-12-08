@@ -65,10 +65,16 @@ Construyo productos completos, de la base de datos al bolsillo del usuario: APIs
     <td width="50%" valign="top">
       <img src="./assets/products/rumbo-icon.svg" alt="Rumbo" width="64" height="64">
       <h3>Rumbo</h3>
-      <p>Plataforma de paquetes de viaje: app y web para que el viajero encuentre, reserve y pague su paquete, panel para las agencias y una app de abordaje para el día de la salida.</p>
+      <p>Plataforma de viajes por Venezuela: el viajero descubre, reserva y paga full days, paquetes y escapadas de agencias verificadas (pago móvil, en dólares o en bolívares a tasa BCV), con web, app móvil y un asistente de IA que recomienda viajes. Las agencias gestionan todo desde su panel, un superadministrador supervisa la plataforma y el guía hace el abordaje con QR y <b>sin conexión</b> el día de la salida.</p>
       <p>
-        <img src="https://img.shields.io/badge/en_diseño-FF8A3D?style=flat-square">
+        <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+        <img src="https://img.shields.io/badge/Angular_21-DD0031?style=flat-square&logo=angular&logoColor=white">
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+        <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white">
+        <img src="https://img.shields.io/badge/en_producción-2EA043?style=flat-square">
       </p>
+      <p><a href="https://vamosrumbo.com">vamosrumbo.com →</a></p>
     </td>
   </tr>
 </table>
